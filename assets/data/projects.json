@@ -1,0 +1,207 @@
+[
+  {
+    "id": "solar-irrigation-midlands",
+    "title": "Midlands Solar Irrigation Cluster",
+    "sector": "Energy & Agriculture",
+    "province": "Midlands",
+    "stage": "Screening",
+    "status": "Published Summary",
+    "budget": "US$1.8M",
+    "readiness": 78,
+    "risk": "Medium",
+    "impact": "3,500 smallholder farmers reached; reduced diesel pumping costs; climate-smart irrigation.",
+    "sponsor": "Agritech Cooperative Consortium",
+    "summary": "A modular solar-powered irrigation project designed to support high-yield horticulture zones across selected Midlands districts.",
+    "timeline": "18\u201324 months",
+    "jobs": "420 direct and indirect jobs",
+    "capitalUse": "Solar pumps, borehole rehabilitation, storage tanks, farmer training, monitoring systems.",
+    "documents": [
+      "Concept note received",
+      "Initial budget received",
+      "Land/user-rights evidence pending",
+      "Environmental screening pending"
+    ],
+    "updates": [
+      "Sponsor intake complete",
+      "Completeness review passed",
+      "Partner due diligence package being prepared"
+    ],
+    "scoreBreakdown": {
+      "Documentation": 82,
+      "Sponsor Capacity": 74,
+      "Impact Logic": 88,
+      "Legal Readiness": 62,
+      "Financial Model": 76
+    }
+  },
+  {
+    "id": "bulawayo-water-resilience",
+    "title": "Bulawayo Water Resilience Initiative",
+    "sector": "Water & Sanitation",
+    "province": "Bulawayo",
+    "stage": "Due Diligence",
+    "status": "Partner Review Required",
+    "budget": "US$3.2M",
+    "readiness": 71,
+    "risk": "Medium-High",
+    "impact": "Improved municipal water resilience, leakage reduction, and community water access.",
+    "sponsor": "Urban Infrastructure Partner Group",
+    "summary": "A staged infrastructure-readiness project focused on non-revenue water reduction, metering support, and community water reliability improvements.",
+    "timeline": "24\u201336 months",
+    "jobs": "190 technical and community support roles",
+    "capitalUse": "Metering pilots, leak detection equipment, GIS mapping, project management, engineering studies.",
+    "documents": [
+      "Pre-feasibility summary received",
+      "Engineering partner identified",
+      "Municipal approvals required",
+      "Procurement plan pending"
+    ],
+    "updates": [
+      "Concept classified as public-benefit infrastructure",
+      "Legal pathway requires authority confirmation",
+      "Technical partner review requested"
+    ],
+    "scoreBreakdown": {
+      "Documentation": 75,
+      "Sponsor Capacity": 70,
+      "Impact Logic": 84,
+      "Legal Readiness": 54,
+      "Financial Model": 72
+    }
+  },
+  {
+    "id": "diaspora-housing-readiness",
+    "title": "Diaspora Housing Readiness Programme",
+    "sector": "Housing & Urban Development",
+    "province": "Harare",
+    "stage": "Concept",
+    "status": "Screening Pending",
+    "budget": "US$5.5M",
+    "readiness": 64,
+    "risk": "High",
+    "impact": "Structured housing delivery pipeline with stronger buyer protection, verified land documents, and phased development controls.",
+    "sponsor": "Diaspora Housing Sponsor Group",
+    "summary": "A governance-first housing project intended to reduce informal risks by requiring land verification, construction milestones, and independent oversight before promotion.",
+    "timeline": "36 months",
+    "jobs": "600 construction and supply-chain roles",
+    "capitalUse": "Land verification, architectural design, site services, phased construction, inspection reporting.",
+    "documents": [
+      "Concept statement received",
+      "Land-title verification required",
+      "Developer track record required",
+      "Buyer protection model required"
+    ],
+    "updates": [
+      "High legal scrutiny applied",
+      "Not eligible for funding activity until independent title verification is complete"
+    ],
+    "scoreBreakdown": {
+      "Documentation": 58,
+      "Sponsor Capacity": 61,
+      "Impact Logic": 77,
+      "Legal Readiness": 35,
+      "Financial Model": 68
+    }
+  },
+  {
+    "id": "manicaland-avocado-value-chain",
+    "title": "Manicaland Avocado Value Chain Hub",
+    "sector": "Agriculture & Export",
+    "province": "Manicaland",
+    "stage": "Investment Readiness",
+    "status": "Published Summary",
+    "budget": "US$950K",
+    "readiness": 86,
+    "risk": "Medium",
+    "impact": "Export readiness, farmer aggregation, cold-chain improvements, and value-chain jobs.",
+    "sponsor": "Eastern Highlands Grower Network",
+    "summary": "A farmer-led aggregation and cold-chain programme designed to improve quality control and export access for avocado producers.",
+    "timeline": "12\u201318 months",
+    "jobs": "280 direct and seasonal roles",
+    "capitalUse": "Packhouse upgrades, cold storage, aggregation logistics, certification support, digital traceability.",
+    "documents": [
+      "Sponsor profile received",
+      "Export buyer interest logged",
+      "Budget received",
+      "Certification plan pending"
+    ],
+    "updates": [
+      "Readiness score improved after sponsor evidence update",
+      "EOI window open for partner discussions only"
+    ],
+    "scoreBreakdown": {
+      "Documentation": 88,
+      "Sponsor Capacity": 86,
+      "Impact Logic": 90,
+      "Legal Readiness": 78,
+      "Financial Model": 87
+    }
+  },
+  {
+    "id": "masvingo-rural-health-diagnostics",
+    "title": "Masvingo Rural Health Diagnostics Network",
+    "sector": "Health & Digital Services",
+    "province": "Masvingo",
+    "stage": "Screening",
+    "status": "Completeness Check",
+    "budget": "US$1.2M",
+    "readiness": 69,
+    "risk": "Medium",
+    "impact": "Improved rural diagnostic access, referral speed, and health-data reporting capability.",
+    "sponsor": "Community Health Innovation Partner",
+    "summary": "A hub-and-spoke diagnostic service concept for rural clinics with digital reporting, sample logistics, and clinical governance controls.",
+    "timeline": "18 months",
+    "jobs": "85 clinical, logistics, and data roles",
+    "capitalUse": "Diagnostic equipment, logistics, data platform configuration, training, quality assurance.",
+    "documents": [
+      "Clinical concept received",
+      "Regulatory partner required",
+      "Privacy assessment required",
+      "Budget assumptions under review"
+    ],
+    "updates": [
+      "Health-data and patient privacy risks flagged for enhanced review"
+    ],
+    "scoreBreakdown": {
+      "Documentation": 70,
+      "Sponsor Capacity": 66,
+      "Impact Logic": 81,
+      "Legal Readiness": 52,
+      "Financial Model": 67
+    }
+  },
+  {
+    "id": "victoria-falls-tourism-smes",
+    "title": "Victoria Falls Tourism SME Accelerator",
+    "sector": "Tourism & SMEs",
+    "province": "Matabeleland North",
+    "stage": "Partner Review",
+    "status": "Published Summary",
+    "budget": "US$650K",
+    "readiness": 82,
+    "risk": "Medium",
+    "impact": "SME formalization, youth employment, tourism supply-chain strengthening, and service-quality training.",
+    "sponsor": "Tourism Enterprise Development Forum",
+    "summary": "An SME support programme for tourism-linked enterprises including training, digital booking readiness, quality assurance, and market access.",
+    "timeline": "12 months",
+    "jobs": "300 SME-supported roles",
+    "capitalUse": "Training, digital tools, market access events, business coaching, reporting and monitoring.",
+    "documents": [
+      "Programme plan received",
+      "Partner letters received",
+      "Monitoring framework drafted",
+      "Funding partner model pending"
+    ],
+    "updates": [
+      "Partner onboarding materials prepared",
+      "Impact reporting dashboard configured"
+    ],
+    "scoreBreakdown": {
+      "Documentation": 84,
+      "Sponsor Capacity": 82,
+      "Impact Logic": 89,
+      "Legal Readiness": 74,
+      "Financial Model": 79
+    }
+  }
+]

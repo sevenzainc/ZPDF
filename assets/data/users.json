@@ -1,0 +1,86 @@
+[
+  {
+    "username": "Admin",
+    "password": "CIP",
+    "role": "Administrator",
+    "name": "Platform Administrator",
+    "email": "admin@zpdf.example"
+  },
+  {
+    "username": "Reviewer",
+    "password": "CIP",
+    "role": "Reviewer",
+    "name": "Project Reviewer",
+    "email": "reviewer@zpdf.example"
+  },
+  {
+    "username": "Diam",
+    "password": "CIP",
+    "role": "Diaspora Member",
+    "name": "Diaspora Member",
+    "email": "diaspora@zpdf.example"
+  },
+  {
+    "username": "Appi",
+    "password": "CIP",
+    "role": "Investor Applicant",
+    "name": "Investor Applicant",
+    "email": "investor@zpdf.example"
+  },
+  {
+    "username": "Projs",
+    "password": "CIP",
+    "role": "Project Sponsor",
+    "name": "Project Sponsor",
+    "email": "sponsor@zpdf.example"
+  },
+  {
+    "username": "PMgr",
+    "password": "CIP",
+    "role": "Project Manager",
+    "name": "Project Manager",
+    "email": "project.manager@zpdf.example"
+  },
+  {
+    "username": "Insp",
+    "password": "CIP",
+    "role": "Project Inspector",
+    "name": "Project Inspector",
+    "email": "project.inspector@zpdf.example"
+  },
+  {
+    "username": "CIPO",
+    "password": "CIP",
+    "role": "CIP Organizer",
+    "name": "CIP Organizer",
+    "email": "cip.organizer@zpdf.example"
+  },
+  {
+    "username": "CIPM",
+    "password": "CIP",
+    "role": "CIP Member",
+    "name": "CIP Member",
+    "email": "cip.member@zpdf.example"
+  },
+  {
+    "username": "GADV",
+    "password": "CIP",
+    "role": "Advisory Council Member",
+    "name": "Advisory Council Member",
+    "email": "advisor@zpdf.example"
+  },
+  {
+    "username": "GCOM",
+    "password": "CIP",
+    "role": "Governance Committee Member",
+    "name": "Governance Committee Member",
+    "email": "committee@zpdf.example"
+  },
+  {
+    "username": "Panel",
+    "password": "CIP",
+    "role": "Project Review Panel Member",
+    "name": "Project Review Panel Member",
+    "email": "panel@zpdf.example"
+  }
+]
